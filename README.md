@@ -4,7 +4,7 @@ This project predicts whether a student is likely to be placed based on their ac
 
 ---
 
-## 🚀 Overview
+## 🚀 Overviewgit
 
 Campus placement plays a crucial role in students’ career planning.
 This project uses a dataset of student records containing features such as CGPA, internships, certifications, aptitude score, and more to predict **placement status (Placed / Not Placed)**.
